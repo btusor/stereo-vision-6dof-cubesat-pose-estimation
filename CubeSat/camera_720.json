@@ -1,0 +1,10 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fx": 650.4692993164062,
+  "fy": 650.4692993164062,
+  "cx": 655.0736083984375,
+  "cy": 361.278076171875,
+  "baseline_m": 0.09505218267440796,
+  "_note": "factory values from the camera (d455_factory_calib.json)"
+}

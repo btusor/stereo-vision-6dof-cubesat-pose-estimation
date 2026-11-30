@@ -1,0 +1,10 @@
+{
+  "width": 1280,
+  "height": 800,
+  "fx": 650.4692993164062,
+  "fy": 650.4692993164062,
+  "cx": 655.0736083984375,
+  "cy": 401.278076171875,
+  "baseline_m": 0.09505218267440796,
+  "_note": "measured from the D455 at 1280x800 (pyrealsense2 intrinsics); the 720 mode is a centred crop, cy = cy_720 + 40"
+}

@@ -1,0 +1,667 @@
+{
+ "_note": "Correct orientation of every test pair, checked by eye on the CAD overlays (2026-11-29). R maps model -> left IR camera. Used only for the evaluation (rank of the correct hypothesis), never by the pose pipeline. 064 and 065: the first version (cubesat_pose.py) chose a wrong orientation there; the correct one is the +Z PCB side facing the camera with +Y on top.",
+ "007": {
+  "R": [
+   [
+    0.7025,
+    -0.0955,
+    0.7053
+   ],
+   [
+    -0.3974,
+    -0.8747,
+    0.2774
+   ],
+   [
+    0.5905,
+    -0.4751,
+    -0.6524
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "008": {
+  "R": [
+   [
+    0.6363,
+    -0.0658,
+    -0.7686
+   ],
+   [
+    0.3318,
+    -0.8761,
+    0.3497
+   ],
+   [
+    -0.6964,
+    -0.4776,
+    -0.5357
+   ]
+  ],
+  "faces": [
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "009": {
+  "R": [
+   [
+    -0.7601,
+    -0.0762,
+    -0.6453
+   ],
+   [
+    0.3742,
+    -0.8632,
+    -0.3388
+   ],
+   [
+    -0.5312,
+    -0.499,
+    0.6847
+   ]
+  ],
+  "faces": [
+   "+Y top PCB",
+   "+X 4holes",
+   "-Z round window"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "010": {
+  "R": [
+   [
+    -0.5778,
+    -0.0991,
+    0.8102
+   ],
+   [
+    -0.3532,
+    -0.8645,
+    -0.3577
+   ],
+   [
+    0.7358,
+    -0.4928,
+    0.4645
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB",
+   "-Z round window"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "011": {
+  "R": [
+   [
+    0.6171,
+    -0.1041,
+    0.78
+   ],
+   [
+    -0.4433,
+    -0.865,
+    0.2353
+   ],
+   [
+    0.6502,
+    -0.4909,
+    -0.5799
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "046": {
+  "R": [
+   [
+    0.8544,
+    0.0226,
+    0.5191
+   ],
+   [
+    -0.131,
+    -0.9574,
+    0.2572
+   ],
+   [
+    0.5028,
+    -0.2877,
+    -0.8151
+   ]
+  ],
+  "faces": [
+   "+Z PCB side",
+   "+Y top PCB",
+   "-X dock"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "047": {
+  "R": [
+   [
+    0.4974,
+    0.0178,
+    0.8674
+   ],
+   [
+    -0.2461,
+    -0.9558,
+    0.1607
+   ],
+   [
+    0.8319,
+    -0.2934,
+    -0.471
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "048": {
+  "R": [
+   [
+    0.4004,
+    -0.0161,
+    0.9162
+   ],
+   [
+    -0.3196,
+    -0.9395,
+    0.1232
+   ],
+   [
+    0.8588,
+    -0.3421,
+    -0.3814
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "051": {
+  "R": [
+   [
+    -0.2557,
+    -0.0178,
+    0.9666
+   ],
+   [
+    -0.3341,
+    -0.9366,
+    -0.1056
+   ],
+   [
+    0.9072,
+    -0.35,
+    0.2336
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "052": {
+  "R": [
+   [
+    -0.6072,
+    -0.0159,
+    0.7944
+   ],
+   [
+    -0.2707,
+    -0.9359,
+    -0.2256
+   ],
+   [
+    0.747,
+    -0.352,
+    0.5639
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB",
+   "-Z round window"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "053": {
+  "R": [
+   [
+    -0.6061,
+    -0.0169,
+    0.7952
+   ],
+   [
+    -0.2711,
+    -0.9355,
+    -0.2265
+   ],
+   [
+    0.7477,
+    -0.3529,
+    0.5624
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB",
+   "-Z round window"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "054": {
+  "R": [
+   [
+    -0.6072,
+    -0.0155,
+    0.7944
+   ],
+   [
+    -0.2707,
+    -0.936,
+    -0.2252
+   ],
+   [
+    0.747,
+    -0.3517,
+    0.5642
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB",
+   "-Z round window"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "055": {
+  "R": [
+   [
+    -0.9011,
+    -0.0062,
+    0.4336
+   ],
+   [
+    -0.1458,
+    -0.9373,
+    -0.3166
+   ],
+   [
+    0.4084,
+    -0.3485,
+    0.8437
+   ]
+  ],
+  "faces": [
+   "-Z round window",
+   "-X dock",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "056": {
+  "R": [
+   [
+    -0.9861,
+    -0.004,
+    -0.1658
+   ],
+   [
+    0.0627,
+    -0.9345,
+    -0.3504
+   ],
+   [
+    -0.1536,
+    -0.3559,
+    0.9218
+   ]
+  ],
+  "faces": [
+   "-Z round window",
+   "+Y top PCB",
+   "+X 4holes"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "057": {
+  "R": [
+   [
+    -0.8211,
+    0.0038,
+    -0.5708
+   ],
+   [
+    0.2011,
+    -0.9339,
+    -0.2955
+   ],
+   [
+    -0.5342,
+    -0.3574,
+    0.7661
+   ]
+  ],
+  "faces": [
+   "-Z round window",
+   "+Y top PCB",
+   "+X 4holes"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "058": {
+  "R": [
+   [
+    -0.8211,
+    0.0041,
+    -0.5708
+   ],
+   [
+    0.2007,
+    -0.9341,
+    -0.2953
+   ],
+   [
+    -0.5344,
+    -0.357,
+    0.7661
+   ]
+  ],
+  "faces": [
+   "-Z round window",
+   "+Y top PCB",
+   "+X 4holes"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "059": {
+  "R": [
+   [
+    -0.4701,
+    0.0085,
+    -0.8826
+   ],
+   [
+    0.3093,
+    -0.935,
+    -0.1738
+   ],
+   [
+    -0.8266,
+    -0.3547,
+    0.4369
+   ]
+  ],
+  "faces": [
+   "+X 4holes",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "060": {
+  "R": [
+   [
+    -0.4702,
+    0.0088,
+    -0.8825
+   ],
+   [
+    0.3094,
+    -0.9348,
+    -0.1742
+   ],
+   [
+    -0.8266,
+    -0.3549,
+    0.4368
+   ]
+  ],
+  "faces": [
+   "+X 4holes",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "061": {
+  "R": [
+   [
+    -0.0448,
+    0.0117,
+    -0.9989
+   ],
+   [
+    0.336,
+    -0.9415,
+    -0.0261
+   ],
+   [
+    -0.9408,
+    -0.3368,
+    0.0383
+   ]
+  ],
+  "faces": [
+   "+X 4holes",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "062": {
+  "R": [
+   [
+    0.5997,
+    0.0099,
+    -0.8002
+   ],
+   [
+    0.2786,
+    -0.9399,
+    0.1972
+   ],
+   [
+    -0.7502,
+    -0.3412,
+    -0.5664
+   ]
+  ],
+  "faces": [
+   "+X 4holes",
+   "+Y top PCB",
+   "+Z PCB side"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "063": {
+  "R": [
+   [
+    0.5997,
+    0.0098,
+    -0.8001
+   ],
+   [
+    0.2784,
+    -0.94,
+    0.1972
+   ],
+   [
+    -0.7502,
+    -0.341,
+    -0.5665
+   ]
+  ],
+  "faces": [
+   "+X 4holes",
+   "+Y top PCB",
+   "+Z PCB side"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "066": {
+  "R": [
+   [
+    0.7581,
+    -0.0113,
+    0.652
+   ],
+   [
+    -0.2295,
+    -0.9405,
+    0.2505
+   ],
+   [
+    0.6104,
+    -0.3395,
+    -0.7156
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "067": {
+  "R": [
+   [
+    0.758,
+    -0.0112,
+    0.6521
+   ],
+   [
+    -0.2294,
+    -0.9405,
+    0.2505
+   ],
+   [
+    0.6105,
+    -0.3395,
+    -0.7155
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "068": {
+  "R": [
+   [
+    0.4767,
+    -0.0154,
+    0.879
+   ],
+   [
+    -0.3059,
+    -0.9403,
+    0.1494
+   ],
+   [
+    0.8242,
+    -0.3401,
+    -0.4529
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "069": {
+  "R": [
+   [
+    0.4755,
+    -0.0148,
+    0.8796
+   ],
+   [
+    -0.3058,
+    -0.9403,
+    0.1495
+   ],
+   [
+    0.8248,
+    -0.34,
+    -0.4517
+   ]
+  ],
+  "faces": [
+   "-X dock",
+   "+Y top PCB"
+  ],
+  "source": "cubesat_pose.py v2, checked by eye"
+ },
+ "064": {
+  "R": [
+   [
+    0.9492,
+    0.0453,
+    -0.3115
+   ],
+   [
+    0.1477,
+    -0.938,
+    0.3136
+   ],
+   [
+    -0.278,
+    -0.3436,
+    -0.897
+   ]
+  ],
+  "faces": [
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "checked by eye (+Z front, +Y top)"
+ },
+ "065": {
+  "R": [
+   [
+    0.9493,
+    -0.0073,
+    -0.3143
+   ],
+   [
+    0.0965,
+    -0.9447,
+    0.3135
+   ],
+   [
+    -0.2992,
+    -0.328,
+    -0.8961
+   ]
+  ],
+  "faces": [
+   "+Z PCB side",
+   "+Y top PCB"
+  ],
+  "source": "checked by eye (+Z front, +Y top)"
+ }
+}

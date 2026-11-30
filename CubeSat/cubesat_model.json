@@ -1,0 +1,91 @@
+{
+  "source": "models/DTU_CubeSat.STL",
+  "units": "mm",
+  "frame": "STL axes, origin at the bounding-box centre (centre_stl in STL coordinates)",
+  "centre_stl": [
+    50.8,
+    56.7,
+    51.75
+  ],
+  "size": [
+    101.6,
+    113.4,
+    103.5
+  ],
+  "faces": [
+    {
+      "name": "+X 4holes",
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset": 50.7
+    },
+    {
+      "name": "-X dock",
+      "normal": [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      "offset": 49.1
+    },
+    {
+      "name": "+Y top PCB",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "offset": 51.0
+    },
+    {
+      "name": "-Y solar",
+      "normal": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "offset": 51.3
+    },
+    {
+      "name": "+Z PCB side",
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "offset": 50.35
+    },
+    {
+      "name": "-Z round window",
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "offset": 49.65
+    }
+  ],
+  "n_sharp_edges": 3466,
+  "n_edge_samples": 12677,
+  "n_surface_samples": 148237,
+  "dock": {
+    "point": [
+      -49.2,
+      10.35,
+      0.25
+    ],
+    "normal": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "pocket_size_mm": [
+      62.1,
+      21.4
+    ]
+  },
+  "edge_angle_deg": 35.0
+}
