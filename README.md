@@ -26,10 +26,6 @@ Full diagram: [`media/pipeline.png`](media/pipeline.png)
 |:---:|:---:|:---:|
 | <img src="media/image_edges.png" width="260"> | <img src="media/cad_edges.png" width="260"> | <img src="media/aligned.png" width="260"> |
 
-<p align="center">
-  <img src="media/docking.png" width="360" alt="Docking pocket and outward normal on the CubeSat">
-</p>
-
 ## Results
 
 * On all **27 verified stereo pairs**, the correct orientation got the highest score, with a margin of 1.07–1.38 (median 1.20) over the best wrong hypothesis.
