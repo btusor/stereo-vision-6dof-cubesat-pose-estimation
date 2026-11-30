@@ -22,3 +22,8 @@ CubeSat/models/
 CubeSat/README_*.md
 CubeSat_model/
 Models/DTUsat-2_Outer-shell-assembly/
+
+# Models: only the final STL goes to GitHub (the rest is backed up locally in Models_backup/)
+Models/*
+!Models/DTU_CubeSat.STL
+Models_backup/
