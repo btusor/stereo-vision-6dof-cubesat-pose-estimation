@@ -14,14 +14,14 @@ __pycache__/
 Calibration/calib_output/calib_images_*/
 Recording/meres/
 Recording/sample/
-CubeSat/v1/
-CubeSat/results_simple/
-CubeSat/figures/
-CubeSat/report/
-CubeSat/models/
+Pose_estimation/v1/
+Pose_estimation/results_simple/
+Pose_estimation/figures/
+Pose_estimation/report/
+Pose_estimation/models/
 Test
-CubeSat/README_*.md
-CubeSat_model/
+Pose_estimation/README_*.md
+Pose_estimation_model/
 Models/DTUsat-2_Outer-shell-assembly/
 
 # Models: only the final STL goes to GitHub (the rest is backed up locally in Models_backup/)
